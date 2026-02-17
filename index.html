@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--------------------Bootstrap-CSS------------------------>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!--------------------Bootstrap-Bundle-Js---------------->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!--------------------FontAwesome----------------->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--------------------Material-icon---------------->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp">
+    <!--------------------Google-fonts---------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <!--------------------StyleSheet---------------------->
+    <link rel="stylesheet" href="./style.css">
+
+    <title>Go Trip a Travel Category</title>
+</head>
+<body>
+
+    <!-----------------------Navbar---------------------->
+
+    <nav class="navbar navbar-expand-lg navbar-light " id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a class="navbar-brand" href="index.html">
+                <i class="fa-sharp fa-solid fa-signs-post px-2"></i>Go Trip
+                </a>
+            </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="explore.html">Explore</a>
+                    </li>
+      
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ml-auto">
+                        <li class="nav-item call">
+                            <a class="nav-link phone active" href="tel:+(21)-234-9999"><span class="fa fa-phone"></span> +(21)-234-9999</a>
+                        </li>
+                        <li class="nav-item search">
+                            <a href="#search" class="search-search nav-link active"><span class="fa fa-search mr-2" aria-hidden="true"></span></a>
+                        </li>
+                </ul>
+        
+          </div>
+        </div>
+      </nav>
+
+
+
+      <!----------------------Slider-1----------------------------->
+
+     <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+           
+            <div class="carousel-inner">
+                <div class="carousel-item slider1 active">
+                    <!-- <img src="./images/bg-1.jpg" class="d-block w-100" alt="..."> -->
+                    <div class="container text-center">
+                        <div class="carousel-caption ">
+                            <h1>WELCOME <br> TO LET'S TRAVEL</h1>
+                            <p class="text-center">
+                                Conse ctetur Lorem ipsum dolor sit amet adipi sicing elit. Quae, velit recu sandae eum necessi tatibus bland itiis adipisci Mollitia placeat modi explicabo voluptatum corporis.
+                            </p>
+                            <button type="button" class="btn btn-primary" >
+                                <a href="contact.html">Book Your Travel</a>
+                            </button>
+                            </div>
+                    </div>
+                </div>
+                <div class="carousel-item slider2">
+                    <!-- <img src="./images/bg-2.jpg" class="d-block w-100" alt="..."> -->
+                    <div class="carousel-caption">
+                        <h1>WELCOME <br> TO LET'S TRAVEL</h1>
+                        <p>
+                            Conse ctetur Lorem ipsum dolor sit amet adipi sicing elit. Quae, velit recu sandae eum rnecessi tatibus bland itiis adipisci Mollitia placeat modi explicabo voluptatum corporis.
+                        </p>
+                        <a class="btn btn-primary" href="contact.html">Book Your Travel</a>
+                    </div>
+                </div>
+                <div class="carousel-item slider3">
+                    <!-- <img src="./images/bg-3.jpg" class="d-block w-100" alt="..."> -->
+                    <div class="carousel-caption ">
+                        <h1>WELCOME <br> TO LET'S TRAVEL</h1>
+                        <p>
+                            Conse ctetur Lorem ipsum dolor sit amet adipi sicing elit. Quae, velit recu sandae eum necessi tatibus bland itiis adipisci Mollitia placeat modi explicabo voluptatum corporis.
+                        </p>
+                        <a class="btn btn-primary" href="contact.html">Book Your Travel</a>
+                    </div>
+                </div>
+            </div>
+          
+      </div>
+
+
+
+      <!-------------------Experts+Form------------------->
+      
+      
+      <section id="main-1">
+            <div class="booking-form">
+                <div class="container">
+                    <div class="booking-now">
+                        <div class="experts-title">
+                            <h2>Get The Best Holiday Planned By Experts!</h2>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Hic fuga sit illo modi aut aspernatur tempore laboriosam saepe dolores eveniet.
+                            </p>
+                        </div>
+
+                        <form action="search-results.html" method="post" class="booking-form">
+                            <div class="row book-form">
+                                <div class="form-input col-md-4">
+                                    <label>Name</label>
+                                    <input type="text" name="" placeholder="Name" required="">
+                                </div>
+                                <div class="form-input col-md-4">
+                                    <label>Destination</label>
+                                    <select name="selectpicker" class="selectpicker">
+                                        <option value="">Any</option>
+                                        <option value="africa">Africa</option>
+                                        <option value="america">America</option>
+                                        <option value="asia">Asia</option>
+                                        <option value="eastern-europe">Eastern Europe</option>
+                                        <option value="europe">Europe</option>
+                                        <option value="south-america">South America</option>
+                                    </select>
+        
+                                </div>
+                                <div class="form-input col-md-4">
+                                    <label>Activity</label>
+                                    <select name="activity" class="selectpicker">
+                                        <option value="">Any</option>
+                                        <option value="city-tours">City Tours</option>
+                                        <option value="cultural-thematic-tours">Cultural &amp; Thematic Tours</option>
+                                        <option value="family-friendly-tours">Family Friendly Tours</option>
+                                        <option value="holiday-seasonal-tours">Holiday &amp; Seasonal Tours</option>
+                                        <option value="indulgence-luxury-tours">Indulgence &amp; Luxury Tours</option>
+                                        <option value="outdoor-activites">Outdoor Activites</option>
+                                        <option value="relaxation-tours">Relaxation Tours</option>
+                                        <option value="wild-adventure-tours">Wild &amp; Adventure Tours</option>
+                                    </select>
+        
+                                </div>
+                                <div class="form-input col-md-4 mt-3">
+        
+                                    <label>Duration</label>
+                                    <select name="duration" class="selectpicker">
+                                        <option value="">Any</option>
+                                        <option value="1">1 Day Tour</option>
+                                        <option value="2">2-4 Days Tour</option>
+                                        <option value="5">5-7 Days Tour</option>
+                                        <option value="7">7+ Days Tour</option>
+                                    </select>
+        
+                                </div>
+                                <div class="form-input col-md-4 mt-3">
+                                    <label>Date</label>
+                                    <input type="date" name="" placeholder="Date" required="">
+                                </div>
+                                <div class="bottom-btn col-md-4 mt-3">
+                                    <label>Submit</label>
+                                    <button class="btn btn-style btn-primary w-100 btn-style">Submit</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+      </section>
+
+      
+      <!-------------------Specifications------------------->
+
+      <section id="specific">
+        <div class="specific-layout">
+            <div class="container-fluid">
+                <div class="row text-left img-grids">
+                        <div class="col-lg-6 col-md-12 col-sm-12 px-0">
+                                <div class="img-left">
+                                    <div class="left-text p-md-5 p-3">
+                                        <h4><a href="#url">The City of Lights</a></h4>
+                                        <p>
+                                            Moll itia placeat modi volup tatem tenetur conse quatur.Conseq tenetur conse quatur adipi sicing elit. 
+                                        </p>
+                                    </div>
+                                </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12 px-0">
+                                <div class="row four-img">
+                                    <div class="col-lg-6 col-md-6 col-sm-12 img-right p-0">
+                                        <div class="right-bg1">
+                                            <div class="right-text  p-md-5 p-3">
+                                                <h4><a href="#url">French-Polynesia</a></h4>
+                                                <p>Lorem ipsum dolor sit amet sed consectetur adipisicing elit. </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-12 img-right p-0">
+                                        <div class="right-bg4">
+                                            <div class="right-text  p-md-5 p-3">
+                                                <h4><a href="#url">Buckingham Palace</a></h4>
+                                                <p>Lorem ipsum dolor sit amet sed consectetur adipisicing elit. </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-12 img-right p-0">
+                                        <div class="right-bg2">
+                                            <div class="right-text  p-md-5 p-3">
+                                                <h4><a href="#url">Australia Nature</a></h4>
+                                                <p>Lorem ipsum dolor sit amet sed consectetur adipisicing elit. </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-12 img-right p-0">
+                                        <div class="right-bg3">
+                                            <div class="right-text  p-md-5 p-3">
+                                                <h4><a href="#url">Turkey Nature</a></h4>
+                                                <p>Lorem ipsum dolor sit amet sed consectetur adipisicing elit. </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+
+      </section>
+
+
+      <!-------------------Destinations------------------->
+
+      <section id="destin">
+            <div class="destin-travel">
+                    <div class="container">
+                        <div class="top-destin">
+                            <div class="destin-title">
+                                <h1>Top Travelling Destinations</h1>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Hic fuga sit illo modi aut aspernatur tempore laboriosam saepe dolores eveniet.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="row destin-gallery">
+                            <div class="col-lg-4 col-md-6 col-sm-12 my-3">
+                                    <div class="destin-card">
+                                        <div class="card">
+                                            <img src="b2 (1).jpg" class="card-img-top" alt="...">
+                                            <div class="card-body">
+                                              <h5 class="card-title">South Island</h5>
+                                              <ul class="date-blog">
+                                                <li><i class="fa-solid fa-clock"></i>&nbsp;7 Days</li>
+                                                <li><span class="fa fa-users"></span>&nbsp;Max People : 5</li>
+                                              </ul>
+                                              <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet itaque labor.</p>
+                                            </div>
+                                            <div class="card-bottom">
+                                               <div class="card-body pt-3">
+                                                <a href="#" class="card-link">from $525</a>
+                                                <button type="button" class="btn btn-card">
+                                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                                </button>
+                                               </div>
+                                            </div>
+                                          </div>
+                                    </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6 col-sm-12 my-3">
+                                <div class="destin-card">
+                                    <div class="card">
+                                        <img src="b1.jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                          <h5 class="card-title">News Zealand</h5>
+                                          <ul class="date-blog">
+                                            <li><i class="fa-solid fa-clock"></i>&nbsp;7 Days</li>
+                                            <li><span class="fa fa-users"></span>&nbsp;Max People : 5</li>
+                                          </ul>
+                                          <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet itaque labor.</p>
+                                        </div>
+                                        <div class="card-bottom">
+                                            <div class="card-body pt-3">
+                                            <a href="#" class="card-link">from $800</a>
+                                            <button type="button" class="btn btn-card">
+                                                <i class="fa-solid fa-circle-chevron-right"></i>
+                                            </button>
+                                          </div>
+                                        </div>
+                                      </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6 col-sm-12 my-3">
+                                <div class="destin-card">
+                                    <div class="card">
+                                        <img src="b3.jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                          <h5 class="card-title">Bora Bora</h5>
+                                          <ul class="date-blog">
+                                            <li><i class="fa-solid fa-clock"></i>&nbsp;7 Days</li>
+                                            <li><span class="fa fa-users"></span>&nbsp; Max People : 5</li>
+                                          </ul>
+                                          <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet itaque labor.</p>
+                                        </div>
+                                        <div class="card-bottom pt-3">
+                                            <div class="card-body">
+                                                <a href="#" class="card-link">from $600</a>
+                                                <button type="button" class="btn btn-card">
+                                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+      </section>
+
+
+      <!-------------------Explore------------------->
+
+      <section id="explore">
+            <div class="exclusive">
+                <div class="container">
+                    <div class="explore-pkg">
+                        <div class="row">
+                            <div class="col-lg-6 col-md-12 col-sm-12">
+                                 <div class="explore-left">
+                                    <img src="b1.jpg" alt="">
+                                 </div>
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12">
+                                    <div class="explore-right">
+                                        <h6>EXPLORE</h6>
+                                        <h2>Exclusive vacation Packages and Travel services for you.</h2>
+                                        <p>
+                                            Moll itia placeat modi expl icabo volup tatum corporis unde Dicta, provident Rem adipisci Moll itia placeat modi volup tatem tenetur conse quatur.
+                                            Conseq tenetur conse quatur adipi sicing elit.
+                                        </p>
+                                        <button type="button" class="btn explore-btn mt-4">
+                                            <a href="">Read More</a>
+                                        </button>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+      </section>
+
+
+      <!-------------------Journey------------------>
+
+      <section id="journey">
+            <div class="main-last">
+                    <div class="container text-center">
+                        <div class="journey-text mt-5 mx-2">
+                            <h2>We Are With You At Every Stage Of Your Journey</h2>
+                            <p>
+                                Fugit tempora dolor dolore recusandae aut at cum autem esse neque.
+                                 Consequuntur dolor sequi nulla corrupti blanditiis similique
+                            </p>
+
+                            <button type="button" class="btn journey-btn mt-5">
+                                <a href="contact.html">Book Your Travel</a>
+                            </button>
+                        </div>
+                    </div>
+            </div>
+      </section>
+
+
+      <!-------------------footer---------------->
+
+      <section id="footer">
+            <div class="footer-info">
+                <div class="container">
+                    <div class="about-data py-4">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-6 col-sm-6">
+                                <div class="contact">
+                                    <h2>Contact Us</h2>
+                                    <ul>
+                                        <li><p><i class="fa-solid fa-location-dot"></i>California, #32841 block,
+                                            #221DRS 75 West Rock,
+                                            Maple Building, UK.</p></li>
+                                        <li><a href="tel:+7-800-999-800"><i class="fa-solid fa-phone"></i> +(21)-255-999-8888</a></li>
+                                        <li><a href="mailto:estate-mail@support.com" class="mail"><i class="fa-solid fa-envelope-open"></i> Exterior-mail@support.com</a></li>
+                                    </ul>
+                                    <div class="social-icons">
+                                        <a href="#facebook" class="facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                        <a href="#twitter" class="twitter"><i class="fa-brands fa-twitter"></i></a>
+                                        <a href="#instagram" class="instagram"><i class="fa-brands fa-instagram"></i></a>
+                                        <a href="#google-plus" class="google-plus"><i class="fa-brands fa-google-plus-g"></i></a>
+                                        <a href="#linkedin" class="linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-2 col-md-6 col-sm-6">
+                                    <div class="category px-3">
+                                        <h2>Category</h2>
+                                        <ul>
+                                            <li>Event Travel</li>
+                                            <li>Holiday Trip</li>
+                                            <li>Group Tour</li>
+                                            <li>Holiday Packages</li>
+                                            <li>Gap Year</li>
+                                        </ul>
+                                    </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-6 col-sm-6 order-lg-third order-last">
+                                    <div class="gallery">
+                                        <h2>Latest Gllery</h2>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-lg-4 col-md-4 col-sm-4 latest">
+                                            <a href=""> <img src="b3.jpg" alt=""> </a>
+                                        </div>
+                                        <div class="col-lg-4 col-md-4 col-sm-4 latest">
+                                            <a href=""> <img src="b8.jpg" alt=""> </a>
+                                        </div>
+                                        <div class="col-lg-4  col-md-4 col-sm-4 latest">
+                                            <a href=""> <img src="b7.jpg" alt=""> </a>
+                                        </div>
+                                        <div class="col-lg-4  col-md-4 col-sm-4 latest">
+                                            <a href=""> <img src="b1.jpg" alt=""> </a>
+                                        </div>
+                                        <div class="col-lg-4  col-md-4 col-sm-4 latest">
+                                            <a href=""> <img src="b6.jpg" alt=""> </a>
+                                        </div>
+                                        <div class="col-lg-4  col-md-4 col-sm-4 latest">
+                                            <a href=""> <img src="b5.jpg" alt=""> </a>
+                                        </div>
+                                    </div>
+                            </div>
+
+                            <div class="col-lg-2 col-md-6 col-sm-6 order-lg-last order-third">
+                                <div class="category px-3">
+                                    <h2>Travel & Trip</h2>
+                                    <ul>
+                                        <li>Bahamas</li>
+                                        <li>Cambodia</li>
+                                        <li>Dominica</li>
+                                        <li>Egypt</li>
+                                        <li>Germany</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="footer-bottom text-center pt-5">
+                        <p>© 2024 Go Trip. All rights reserved | Designed by <a href="https://www.instagram.com/hashir.ch296?igsh=Z2c5bGE2NzZ4azlt">Hashir ch</a></p>
+                    </div>
+                </div>
+            </div>
+      </section>
+
+
+</body>
+</html>
+
+<script>
+    const navbar = document.querySelector('#navbar');
+window.onscroll = () => {
+    if (window.scroll > 0) {
+        navbar.classList.add('nav-active');
+        console.log('hello')
+        
+    } else {
+        navbar.classList.remove('nav-active');
+    }
+};
+</script>
